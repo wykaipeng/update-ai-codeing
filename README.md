@@ -1,4 +1,4 @@
-# update-ai-codeing
+# update-ai-coding
 
 Windows 每日检查并按需更新常用 AI CLI 工具（claude code / codex / gemini / ccg-workflow），并在 `claude` 更新后自动更新 `ccline` 与执行补丁。
 
